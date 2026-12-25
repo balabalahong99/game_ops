@@ -1,0 +1,5 @@
+[
+  {"name":"login","state":"running","latency_ms":110,"disk_percent":42},
+  {"name":"game-world","state":"running","latency_ms":420,"disk_percent":87},
+  {"name":"matchmaking","state":"stopped","latency_ms":0,"disk_percent":51}
+]

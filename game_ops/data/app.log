@@ -1,0 +1,3 @@
+2026-12-25T10:00:00+08:00 ERROR path=/api/login 登录服务处理超时
+2026-12-25T10:00:01+08:00 ERROR path=/api/match 匹配服务处理超时
+2026-12-25T10:00:02+08:00 INFO path=/health 服务正常
